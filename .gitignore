@@ -1,0 +1,5 @@
+funasr_env/
+.gradio/
+__pycache__/
+*.pyc
+.DS_Store
