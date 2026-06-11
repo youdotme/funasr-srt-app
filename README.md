@@ -16,12 +16,10 @@ funasr-project/
 
 | 组件 | 版本/说明 |
 |------|-----------|
-| Python | 3.14.3（Homebrew） |
-| PyTorch | 2.12.0 |
+| Python | 3.10+ |
+| PyTorch | 2.0+ |
 | FunASR | 1.3.9 |
 | Gradio | 6.16.0 |
-| 设备 | Apple M1 (arm64)，MPS 加速 |
-| 操作系统 | macOS |
 
 ## 功能
 
@@ -45,11 +43,11 @@ funasr-project/
 
 ```bash
 # 方式一：脚本启动（推荐）
-/Users/lei/Documents/proj/funasr-project/start.sh
+./start.sh
 
 # 方式二：手动启动
-source /Users/lei/Documents/proj/funasr-project/funasr_env/bin/activate
-python3 /Users/lei/Documents/proj/funasr-project/funasr_web.py
+source funasr_env/bin/activate
+python3 funasr_web.py
 ```
 
 启动后访问 `http://localhost:7860`，终端 `Ctrl+C` 退出。
@@ -63,7 +61,7 @@ python3 -m venv funasr_env
 # 激活
 source funasr_env/bin/activate
 
-# 安装 PyTorch（Apple Silicon）
+# 安装 PyTorch（具体命令见 pytorch.org）
 pip install torch torchaudio
 
 # 安装 FunASR 及 Web 依赖
